@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.webp" type="image/png">
+    <link rel="apple-touch-icon" href="favicon.webp">
+
+    <title>Terraria 3D Mod</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;900&amp;display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Lexend', sans-serif;
+        }
+
+        body {
+            background: #191A1E;
+            color: #eee;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 20px 10px;
+        }
+
+        .hero h1 {
+            font-size: 20px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.4;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            width: 100%;
+            max-width: 520px;
+            padding: 20px 20px 0;
+            color: #888;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .section-title::before,
+        .section-title::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: rgba(120, 120, 120, 0.5);
+        }
+
+        .game-image {
+            width: calc(100% - 30px);
+            max-width: 520px;
+            height: auto;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+            margin: 24px 15px 20px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            width: calc(100% - 30px);
+            max-width: 520px;
+            margin: 0 15px;
+        }
+
+        .store-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            padding: 12px 20px;
+            border-radius: 8px;
+            color: #fff;
+            text-decoration: none;
+            border: 1px solid #444;
+            -webkit-tap-highlight-color: transparent;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .store-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(130, 130, 130, 0.2);
+        }
+
+        .store-btn img {
+            width: 30px;
+            height: 30px;
+            flex-shrink: 0;
+        }
+
+        .store-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+            text-align: left;
+        }
+
+        .store-text small {
+            font-size: 11px;
+            font-weight: 400;
+            opacity: 0.85;
+        }
+
+        .store-text strong {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .android-btn {
+            background: linear-gradient(135deg, #00ff4c, #01972e);
+        }
+
+        .ios-btn {
+            background: linear-gradient(135deg, #18BFFB, #2072F3);
+        }
+
+        .and-btn {
+            background: linear-gradient(135deg, #ff0202, #e70a0a);
+        }
+
+        .io-btn {
+            background: linear-gradient(135deg, #aa00ff, #8501b9);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <h1>WELCOME TO TERRARIA 3D MOD DOWNLOAD PAGE</h1>
+    </div>
+
+    <div class="section-title">Download</div>
+
+    <img class="game-image" src="1.webp" alt="Terraria">
+    <div class="buttons">
+        <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3856027527"
+            target="_blank" class="store-btn ios-btn">
+            <img src="https://cdn.simpleicons.org/steam/white" alt="Google Play">
+            <span class="store-text">
+                <small>Download for</small>
+                <strong>PC</strong>
+            </span>
+        </a>
+    </div>
+
+    <div class="section-title">Tutorial</div>
+
+    <img class="game-image" src="3.webp" alt="Terraria">
+    <div class="buttons">
+        <a href="https://www.tiktok.com/@snowplayz27/video/7723720055472606482"
+            target="_blank" class="store-btn and-btn">
+            <img src="https://cdn.simpleicons.org/tiktok/white" alt="Google Play">
+            <span class="store-text">
+                <small>Tutorial for</small>
+                <strong>Mobile</strong>
+            </span>
+        </a>
+    </div>
+
+    <footer>
+        © 2026 Terraria 3D. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
